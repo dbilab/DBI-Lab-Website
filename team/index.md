@@ -54,7 +54,7 @@ DBI Lab is comprised of a multidisciplinary team of behavioral scientists, data 
       <div class="snig-leaders-grid">
         <div class="portrait-wrapper">
           <div class="portrait" data-style="card">
-            <img src="{{ 'images/team/Weslyn-Low.jpg' | relative_url }}" class="portrait-image" alt="Weslyn Low" {% include fallback.html %}>
+            <img src="{{ 'images/team/Weslyn-Low.JPG' | relative_url }}" class="portrait-image" alt="Weslyn Low" {% include fallback.html %}>
             <span class="portrait-name">Weslyn Low</span>
             <span class="portrait-description">Overall Project Director</span>
             <span class="portrait-affiliation">SNIG</span>
@@ -62,7 +62,7 @@ DBI Lab is comprised of a multidisciplinary team of behavioral scientists, data 
         </div>
         <div class="portrait-wrapper">
           <div class="portrait" data-style="card">
-            <img src="{{ 'images/team/Magdalene-Tong.jpg' | relative_url }}" class="portrait-image" alt="Magdalene Tong" {% include fallback.html %}>
+            <img src="{{ 'images/team/Magdalene-Tong.JPG' | relative_url }}" class="portrait-image" alt="Magdalene Tong" {% include fallback.html %}>
             <span class="portrait-name">Magdalene Tong</span>
             <span class="portrait-description">Vice Project Director</span>
             <span class="portrait-affiliation">SNIG</span>
