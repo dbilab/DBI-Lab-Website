@@ -189,6 +189,47 @@ main {
   gap: 20px;
 }
 
+// SNIG Section Styling
+.snig-team-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.snig-leaders-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.snig-combined-bio {
+  background: var(--background);
+  padding: 30px 35px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--light-gray);
+  text-align: center;
+  line-height: 1.75;
+  font-size: 1.02rem;
+  color: var(--text);
+  width: 100%;
+  box-sizing: border-box;
+
+  p {
+    margin: 0 0 20px 0;
+  }
+}
+
+.snig-link-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
 // PI Section
 .pi-section {
   display: flex;

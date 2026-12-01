@@ -15,6 +15,7 @@ DBI Lab is comprised of a multidisciplinary team of behavioral scientists, data 
   <button class="team-tab-btn" data-filter="researchers">Researchers</button>
   <button class="team-tab-btn" data-filter="students">Students</button>
   <button class="team-tab-btn" data-filter="engagement">Engagement</button>
+  <button class="team-tab-btn" data-filter="snig">SNIG</button>
   <button class="team-tab-btn" data-filter="alum">Selected Alumni</button>
 </div>
 
@@ -44,6 +45,38 @@ DBI Lab is comprised of a multidisciplinary team of behavioral scientists, data 
     <h2 class="team-group-title">Digital Engagement</h2>
     <div class="team-grid">
       {% include list.html data="members" component="portrait" style="card" filter="role == 'associates'" %}
+    </div>
+  </div>
+
+  <div class="team-group-section" data-group="snig">
+    <h2 class="team-group-title">Singapore Nursing Innovation Group (SNIG)</h2>
+    <div class="snig-team-container">
+      <div class="snig-leaders-grid">
+        <div class="portrait-wrapper">
+          <div class="portrait" data-style="card">
+            <img src="{{ 'images/team/Weslyn-Low.jpg' | relative_url }}" class="portrait-image" alt="Weslyn Low" {% include fallback.html %}>
+            <span class="portrait-name">Weslyn Low</span>
+            <span class="portrait-description">Overall Project Director</span>
+            <span class="portrait-affiliation">SNIG</span>
+          </div>
+        </div>
+        <div class="portrait-wrapper">
+          <div class="portrait" data-style="card">
+            <img src="{{ 'images/team/Magdalene-Tong.jpg' | relative_url }}" class="portrait-image" alt="Magdalene Tong" {% include fallback.html %}>
+            <span class="portrait-name">Magdalene Tong</span>
+            <span class="portrait-description">Vice Project Director</span>
+            <span class="portrait-affiliation">SNIG</span>
+          </div>
+        </div>
+      </div>
+      <div class="snig-combined-bio">
+        <p>
+          <strong>Weslyn &amp; Magdalene</strong> serve as the Overall Project Director &amp; Vice Project Director of SNIG (Singapore Nursing Innovation Group) respectively, championing the intersection of nursing, innovation and healthcare transformation. Through SNIG, they are committed to empowering nursing students with early exposure to health innovation and creating meaningful platforms for ideas to be nurtured, developed and brought to life. Drawing on their leadership experience and previous involvement in SHIFT, they are now driving efforts to extend SNIG’s reach beyond academia and into Singapore’s healthcare clusters, fostering greater collaboration and cultivating a culture of innovation among the wider nursing community.
+        </p>
+        <div class="snig-link-wrapper">
+          {% include button.html link="snig" text="Learn More About SNIG" icon="fa-solid fa-arrow-right" style="outline" %}
+        </div>
+      </div>
     </div>
   </div>
 
